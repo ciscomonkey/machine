@@ -1,5 +1,6 @@
 - name: Homebrew
   include_tasks: homebrew.yml
+  tags: [brew_report]
 
 - name: Installing Homebrew Applications
   homebrew:

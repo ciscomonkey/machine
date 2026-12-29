@@ -1,0 +1,19 @@
+---
+
+- name: Get installed formulae
+  ansible.builtin.command: brew leaves --installed-on-request
+  register: installed_formulae
+  changed_when: false
+  check_mode: false
+
+- name: Get installed casks
+  ansible.builtin.command: brew list --cask -1
+  register: installed_casks
+  changed_when: false
+  check_mode: false
+
+- name: Report items missing from vars/main.yml
+  ansible.builtin.debug:
+    msg:
+      missing_formulae: "{{ installed_formulae.stdout_lines | difference(applications) }}"
+      missing_casks: "{{ installed_casks.stdout_lines | difference(cask_applications) }}"

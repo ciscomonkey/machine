@@ -21,6 +21,14 @@ If you need to edit anything, this is the time to do it.  Once done, run:
 $ ./setup
 ```
 
+## Updating brew packages
+
+From time to time it's always good to update the list to keep up to date.  To show missing applications and casks that are installed, but not included in the current ```roles/setup/vars/main.yml``` run:
+
+```console
+$ ansible-playbook playbook.yml --tags brew_report
+```
+
 ## Todo:
 
 brew install autoenv

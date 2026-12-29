@@ -10,3 +10,10 @@
 #   homebrew_tap: tap={{ item }}
 #   with_items:
 #     - neovim/homebrew-neovim
+
+- name: Report items missing from vars
+  ansible.builtin.include_tasks:
+    file: homebrew_report.yml
+    apply:
+      tags: [never, brew_report]
+  tags: [never, brew_report]

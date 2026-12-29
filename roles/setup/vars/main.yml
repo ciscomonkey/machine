@@ -5,52 +5,99 @@ general:
 
 # Homebrew applications
 applications:
-  - awscli@1
+  - act
+  - age
+  - ansible
+  - argocd
+  - automake
+  - awscli
+  - betterleaks
+  - bison
+  - chruby
+  - copier
   - coreutils
   - curl
+  - duckdb
   - findutils
+  - frizbee
   - gawk
+  - gdbm
   - gh
   - git
+  - gitleaks
   - gnu-getopt
   - gnu-indent
   - gnu-sed
   - gnu-tar
-  - gnutls
-  - gpg
+  - gnupg
+  - go
+  - go-task
   - grc
+  - helm
   - htop
+  - httpie
+  - hugo
+  - jfrog-cli
+  - jq
+  - just
+  - kubeseal
+  - kustomize
+  - kyverno
+  - libmagic
+  - minikube
   - ncdu
+  - neovim
+  - node
+  - nushell
+  - pinentry-mac
+  - pnpm
+  - podman-compose
+  - poetry
+  - postgresql@17
   - pstree
+  - pyenv
+  - rancher-cli
+  - redis
+  - rename
+  - ruby-install
+  - rustup
+  - sops
   - stoken
+  - terraform-docs
+  - terragrunt
+  - tfenv
+  - trivy
   - tree
   - unar
+  - uv
   - vim
-  - neovim
   - watch
   - wget
+  - yq
+  - zola
 
 
 # Homebrew cask applications
 cask_applications:
-  - google-chrome
-  - iterm2
-  # - 1password
+  - 1password
   - 1password-cli
-  - evernote
-  - skitch
-  - hazel
- 
-  # https://github.com/sindresorhus/quick-look-plugins
-  
-  - qlcolorcode
-  - qlstephen
-  - qlmarkdown
-  - quicklook-json
-  - qlimagesize
-  - suspicious-package
   - apparency
-  - quicklookase
+  - db-browser-for-sqlite
+  - dbeaver-community
+  - dbeaverultimate
+  - evernote
+  - font-hack-nerd-font
+  - google-chrome
+  - hazel
+  - iterm2
+  - powershell
+  - qlimagesize
+  - qlmarkdown
+  - qlstephenswift
   - qlvideo
-
+  - quicklook-video
+  - rancher
+  - skitch
+  - suspicious-package
+  - syntax-highlight
   - visual-studio-code
