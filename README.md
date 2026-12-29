@@ -21,6 +21,16 @@ If you need to edit anything, this is the time to do it.  Once done, run:
 $ ./setup
 ```
 
+## Github PAT
+
+If you need a PAT to access your dotfiles repo, generate a PAT with access to the repo.  Only permissions that should be set are content:read, metadata:read.
+
+```console
+read -rs GITHUB_PAT   # paste the token, then press Enter
+ansible-playbook playbook.yml -e "github_token=$GITHUB_PAT"
+unset GITHUB_PAT
+```
+
 ## Updating brew packages
 
 From time to time it's always good to update the list to keep up to date.  To show missing applications and casks that are installed, but not included in the current ```roles/setup/vars/main.yml``` run:
@@ -31,18 +41,11 @@ $ ansible-playbook playbook.yml --tags brew_report
 
 ## Todo:
 
-brew install autoenv
-pip3 install virtualenv virtualenvwrapper
-add bashrc stuff
-
-* Applications
-  * virtualenv and dev tools
+* uv plugins (ruff, etc)
 * App Config files:
   * ST3
   * iTerm2
   * Git
   * Hazel
-* Certificates?
-* Licenses?
 * Create ~/bin
   * Populate apps - They're in github right? ;D
