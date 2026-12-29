@@ -85,8 +85,6 @@ cask_applications:
   - 1password-cli
   - apparency
   - db-browser-for-sqlite
-  - dbeaver-community
-  - dbeaverultimate
   - evernote
   - font-hack-nerd-font
   - google-chrome
