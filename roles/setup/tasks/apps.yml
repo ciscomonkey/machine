@@ -13,3 +13,10 @@
     name: "{{item}}"
     state: installed
   with_items: "{{cask_applications}}"
+
+- name: Install Oh-My-Zsh
+  ansible.builtin.include_tasks:
+    file: ohmyzsh.yml
+    apply:
+      tags: [ohmyzsh]
+  tags: [ohmyzsh]

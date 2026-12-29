@@ -1,6 +1,6 @@
 - name: Application Installs
   include_tasks: apps.yml
-  tags: [brew_report]
+  tags: [brew_report, ohmyzsh]
 
 - name: Configuration
   include_tasks: configuration.yml
