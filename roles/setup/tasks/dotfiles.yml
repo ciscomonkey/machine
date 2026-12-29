@@ -1,9 +1,19 @@
+- name: Require GitHub token for private dotfiles repository
+  ansible.builtin.assert:
+    that: github_pat | length > 0
+    fail_msg: Set the GITHUB_PAT environment variable before running this playbook.
+
 - name: Download dotfiles
   git:
     repo: https://github.com/ciscomonkey/dotfiles.git
     dest: ~/.dotfiles_git
     version: master
     update: yes
+  environment:
+    GIT_CONFIG_COUNT: "1"
+    GIT_CONFIG_KEY_0: http.https://github.com/.extraheader
+    GIT_CONFIG_VALUE_0: "AUTHORIZATION: basic {{ ('x-access-token:' ~ github_pat) | b64encode }}"
+  no_log: true
   become: false
 
 - name: Install dotFiles

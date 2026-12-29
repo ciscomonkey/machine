@@ -3,6 +3,8 @@
 general:
   local_home: "{{ lookup('env', 'HOME') }}"
 
+github_pat: "{{ lookup('env', 'GITHUB_PAT') }}"
+
 # Homebrew applications
 applications:
   - act
